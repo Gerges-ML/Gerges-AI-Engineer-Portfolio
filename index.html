@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gerges Emad — AI Engineer</title>
 <meta name="claude:search" content="Personal portfolio of Gerges Emad, an AI engineer in Cairo. Browse projects in computer vision, NLP and generative AI, skills, experience and contact details. Features a live animated neural network in the hero, a grid and list project switcher and an Arabic and English toggle. Similar to a developer portfolio site.">
+<meta property="og:title" content="Gerges Emad — AI Engineer">
+<meta property="og:description" content="AI engineer building computer vision, NLP and generative AI systems.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="neural-network.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="neural-network.png">
+<meta name="theme-color" content="#05030f">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -118,10 +125,11 @@ footer{text-align:center;color:var(--mute);font-size:14px;padding:30px 16px}
 <div id="proj">
 <article class="card">
 <small data-ar="رؤية حاسوبية وOCR">Computer vision and OCR</small>
-<h3 data-ar="تصويت إلكتروني بالتحقق البيومتري">E-Voting with biometric verification</h3>
-<div><p data-ar="منصة تصويت آمنة بتتحقق من هوية الناخب لحظيًا. بتقارن الكاميرا بصورة البطاقة باستخدام كشف الوجه وOCR قبل ما تسمح بالدخول.">A secure e-voting platform that verifies voter identity in real time. It compares a live camera feed with the national ID photo using face detection and OCR.</p></div>
-<div><div class="tags"><span>Face Detection</span><span>OCR</span><span>OpenCV</span><span>Python</span></div>
-<ol class="flow"><li data-ar="التقاط الكاميرا">Capture</li><li data-ar="كشف الوجه">Detect face</li><li data-ar="قراءة البطاقة">Read ID</li><li data-ar="مطابقة">Match</li><li data-ar="سماح أو رفض">Grant or deny</li></ol></div>
+<h3>Egyptian-id-verification</h3>
+<div><p data-ar="بيقرأ وش بطاقة الرقم القومي المصرية من صورة ويستخرج الاسم والرقم القومي ويتحقق منه، وبيقارن صورة البطاقة بوش الشخص قدام الكاميرا. تم تدريب 3 نماذج YOLOv8 وفيه واجهة FastAPI. نموذج تعليمي، مش للاستخدام في قرارات هوية حقيقية.">Reads the front of an Egyptian national ID from a photo, extracts and validates the name and national number, and compares the card portrait with a live face. Three fine-tuned YOLOv8 detectors and a FastAPI service. An educational prototype, not for real identity decisions.</p></div>
+<div><div class="tags"><span>YOLOv8</span><span>EasyOCR</span><span>InsightFace</span><span>FastAPI</span><span>Python</span></div>
+<ol class="flow"><li data-ar="كشف البطاقة">Detect card</li><li data-ar="قراءة الحقول">Read fields</li><li data-ar="قراءة الأرقام">Read digits</li><li data-ar="مطابقة الوش">Match face</li></ol>
+<p style="margin:12px 0 0"><a href="https://github.com/Gerges-ML/Egyptian-id-verification" data-ar="شوف على GitHub">View on GitHub</a></p></div>
 </article>
 <article class="card">
 <small data-ar="معالجة لغة">NLP and transformers</small>
